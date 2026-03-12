@@ -21,4 +21,10 @@ public class MarcaTest extends GenericTest<Marca> {
         controller.fillLogin();
         controller.compareVisibleMessage();
     }
+
+    // TO-DO Check cover visibility
+    @Test
+    public void checkCover() {
+
+    }
 }

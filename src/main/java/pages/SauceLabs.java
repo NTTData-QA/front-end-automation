@@ -5,8 +5,8 @@ import org.openqa.selenium.WebElement;
 import utilities.enums.Direction;
 
 public class SauceLabs extends GenericPage{
-    @AndroidFindBy(accessibility = "Sauce Labs Fleece Jacket")
-    WebElement sweatshirt;
+    @AndroidFindBy(uiAutomator = "new UiSelector().resourceId(\"com.saucelabs.mydemoapp.android:id/productIV\").instance(0)")
+    WebElement backpack;
 
     @AndroidFindBy(id = "com.saucelabs.mydemoapp.android:id/plusIV")
     WebElement plusButton;
@@ -47,11 +47,9 @@ public class SauceLabs extends GenericPage{
     @AndroidFindBy(accessibility = "Saves user info for checkout")
     WebElement payment;
 
-
-
-    public void buySweatshirts(){
-        scrollToElement(sweatshirt,Direction.UP,true);
-        sweatshirt.click();
+    public void buyBackPack(){
+        scrollToElement(backpack,Direction.UP,true);
+        backpack.click();
         scrollToElement(plusButton,Direction.UP,true);
         plusButton.click();
         addCart.click();

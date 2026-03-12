@@ -2,6 +2,7 @@ package pages;
 
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.FindBys;
 
 public class Marca extends GenericPage {
 
@@ -27,9 +28,11 @@ public class Marca extends GenericPage {
     }
 
     public void fillLogin() {
+        waitForVisibility(loginButton);
         loginButton.click();
         emailField.sendKeys("Forcing error...");
         nextButton.click();
+        waitForVisibility(errorMessage);
     }
 
     public void compareVisibleMessage() {
